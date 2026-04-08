@@ -75,8 +75,8 @@ Grandma-Tests-Everything/
 
 2. 下載專案 (Clone)
 ``` Bash
-git clone [https://github.com/vansleee/ithome-qa-engineer-fullstack-guide.git](https://github.com/vansleee/ithome-qa-engineer-fullstack-guide.git)
-cd ithome-qa-engineer-fullstack-guide
+git clone git@github.com:vansleee/grandma-tests-better.git
+cd grandma-tests-better
 ```
 3. 安裝依賴 (Install Dependencies)
    Python 環境:
