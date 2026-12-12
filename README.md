@@ -6,6 +6,8 @@
 > 如果你從書上的舊網址 `github.com/vansleee/grandma-tests-better` 來到這裡，你找對地方了！本書的範例程式碼已搬到 GitHub 組織「阿嬤的測試實驗室」。舊連結會自動轉到這一頁，你可以繼續依照書中的章節找範例，也可以把新網址加入書籤。
 >
 > 新網址：[https://github.com/grandma-test-lab/grandma-tests-better](https://github.com/grandma-test-lab/grandma-tests-better)
+>
+> [找 Bug 挑戰](https://github.com/grandma-test-lab/grandma-bughunt-challenge) ｜ 第一版修正（待補）
 
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Python](https://img.shields.io/badge/python-3.9+-blue)
