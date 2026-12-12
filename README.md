@@ -7,7 +7,7 @@
 >
 > 新網址：[https://github.com/grandma-test-lab/grandma-tests-better](https://github.com/grandma-test-lab/grandma-tests-better)
 >
-> [找 Bug 挑戰](https://github.com/grandma-test-lab/grandma-bughunt-challenge) ｜ 第一版修正（待補）
+> [找 Bug 挑戰](https://github.com/grandma-test-lab/grandma-bughunt-challenge) ｜ [第一版修正](ERRATA.md)
 
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Python](https://img.shields.io/badge/python-3.9+-blue)
