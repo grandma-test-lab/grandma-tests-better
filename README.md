@@ -9,7 +9,7 @@
 >
 > [找 Bug 挑戰](https://github.com/grandma-test-lab/grandma-bughunt-challenge) ｜ [第一版修正](ERRATA.md) ｜ [到天瓏購書](https://www.tenlong.com.tw/products/9786264144476)
 
-<a href="https://www.tenlong.com.tw/products/9786264144476"><img src="https://www.drmaster.com.tw/Cover/big/MP22563.jpg" alt="《我阿嬤都比你會測試》封面，前往天瓏購書" width="140"></a>
+<a href="https://www.tenlong.com.tw/products/9786264144476"><img src="Resources/first-edition-cover.jpg" alt="《我阿嬤都比你會測試》封面，前往天瓏購書" width="140"></a>
 
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Python](https://img.shields.io/badge/python-3.9+-blue)
