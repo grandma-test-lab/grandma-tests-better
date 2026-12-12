@@ -1,5 +1,12 @@
 # 👵 我阿嬤都比你會測試：從生活智慧建立測試思維，到自動化與AI的完整進化
 
+> [!NOTE]
+> **給紙本書讀者：本書的範例搬家了**
+>
+> 如果你從書上的舊網址 `github.com/vansleee/grandma-tests-better` 來到這裡，你找對地方了！本書的範例程式碼已搬到 GitHub 組織「阿嬤的測試實驗室」。舊連結會自動轉到這一頁，你可以繼續依照書中的章節找範例，也可以把新網址加入書籤。
+>
+> 新網址：[https://github.com/grandma-test-lab/grandma-tests-better](https://github.com/grandma-test-lab/grandma-tests-better)
+
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Python](https://img.shields.io/badge/python-3.9+-blue)
 ![TypeScript](https://img.shields.io/badge/typescript-5.0+-blue)
@@ -75,7 +82,7 @@ Grandma-Tests-Everything/
 
 2. 下載專案 (Clone)
 ``` Bash
-git clone git@github.com:vansleee/grandma-tests-better.git
+git clone https://github.com/grandma-test-lab/grandma-tests-better.git
 cd grandma-tests-better
 ```
 3. 安裝依賴 (Install Dependencies)
